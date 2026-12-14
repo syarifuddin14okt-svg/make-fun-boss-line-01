@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const line = "'Quick question' at 2am, 'final' meaning final_v7_REAL, and 'your idea' meaning mine from Tuesday — boss, can I get a dictionary for whatever language this job is in?";
+const line = "Boss, 'quick question' at 2:17am, 'final_FINAL_v9' by noon, and my Tuesday idea in your Friday deck — can I get a dictionary, or witness protection for my work?";
 
 if (line.includes("\n") || line.includes("\r")) {
   throw new Error("line must be a single line");

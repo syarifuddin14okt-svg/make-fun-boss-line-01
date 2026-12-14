@@ -2,11 +2,11 @@
 
 # One Line to Your Boss You'd Never Send
 
-> 'Quick question' at 2am, 'final' meaning final_v7_REAL, and 'your idea' meaning mine from Tuesday — boss, can I get a dictionary for whatever language this job is in?
+> Boss, 'quick question' at 2:17am, 'final_FINAL_v9' by noon, and my Tuesday idea in your Friday deck — can I get a dictionary, or witness protection for my work?
 
 ## Why it works
 
-Three exact, instantly recognisable boss moments — the 2am "quick question", the file renamed final_v7_REAL, and the idea stolen since Tuesday — stacked as mistranslations, so the dictionary request lands as the punchline in one read. Revision note: the first draft opened "Quick question: if 'urgent' means 2am…", which read like a complaint about a boss; I cut the conditional framing, front-loaded the three moments, and added the direct "boss," address so it reads as the unsendable line itself, said to his face.
+Three exact, instantly recognisable boss moments — the 2:17am "quick question", the file renamed final_FINAL_v9 by noon, and the Tuesday idea reappearing in the boss's Friday deck — escalate from mistranslation to outright theft, so "witness protection for my work" lands as the sharper punchline after the dictionary setup. Revision note: an earlier draft ended on the dictionary alone; I added the specific times, the Friday deck, and the witness-protection twist, then tightened the tail aloud so the joke snaps shut in one read.
 
 ## Run
 
